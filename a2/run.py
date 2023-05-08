@@ -13,6 +13,8 @@ from sgd import *
 
 # Check Python Version
 import sys
+import utils.transport
+import utils.session
 assert sys.version_info[0] == 3
 assert sys.version_info[1] >= 5
 
